@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GGELS | Admin Panel</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">G</div>
+      <div><strong>GGELS Admin</strong><small>GOVERNMENT GIRLS ELEMENTARY SCHOOL</small></div>
+    </div>
+    <div class="nav-label">WORKSPACE</div>
+      <button class="active" data-page="dashboard"><span class="ico">⌂</span>Dashboard</button>
+      <button data-page="announcements"><span class="ico">♢</span>Announcements</button>
+      <button data-page="events"><span class="ico">▦</span>Events</button>
+      <button data-page="gallery"><span class="ico">▧</span>Gallery</button>
+    </nav>
+    <div class="nav-label">PREFERENCES</div>
+    <nav class="nav"><button data-page="settings"><span class="ico">⚙</span>Settings</button></nav>
+    <div class="sidebar-bottom"><button id="logoutBtn">↪ &nbsp; Log out</button></div>
+  </aside>
+  <div class="mobile-overlay" id="overlay"></div>
+  <main class="main">
+    <header class="topbar">
+      <div class="top-left"><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">GGELS / <strong id="crumb">Dashboard</strong></div></div>
+      <div class="top-right"><span class="status">● Admin workspace</span><div class="avatar">A</div></div>
+    </header>
+    <div class="content">
+      <section class="page active" id="page-dashboard">
+        <div class="page-head"><div><p class="eyebrow">YOUR SCHOOL WEBSITE</p><h1>Welcome back, Madam!</h1><p class="subtitle">Manage your school website easily from one place.</p></div></div>
+        <div class="welcome"><div><h2>Educate. Empower. Excel.</h2><p>Keep your school community updated with announcements, events and memories.</p></div><div class="welcome-mark">GGELS</div></div>
+        <div class="stats">
+          <div class="stat"><div class="stat-icon">♢</div><div><small>Announcements</small><strong id="statAnnouncements">0</strong></div></div>
+          <div class="stat"><div class="stat-icon">▦</div><div><small>School events</small><strong id="statEvents">0</strong></div></div>
+          <div class="stat"><div class="stat-icon">▧</div><div><small>Gallery photos</small><strong id="statPhotos">0</strong></div></div>
+        </div>
+        <div class="two-col">
+          <div class="panel"><div class="panel-head"><h3>Recent announcements</h3><button class="text-link" data-goto="announcements">View all →</button></div><div id="recentAnnouncements"></div></div>
+          <div class="panel"><div class="panel-head"><h3>Quick actions</h3></div><div class="quick-grid">
+            <button class="quick" data-add="announcement"><span>＋</span><strong>New announcement</strong></button>
+            <button class="quick" data-add="event"><span>＋</span><strong>Add school event</strong></button>
+            <button class="quick" data-goto="gallery"><span>▧</span><strong>Manage gallery</strong></button>
+            <button class="quick" data-goto="events"><span>▦</span><strong>View events</strong></button>
+          </div></div>
+        </div>
+      </section>
+      <section class="page" id="page-announcements">
+        <div class="page-head"><div><p class="eyebrow">SCHOOL UPDATES</p><h1>Announcements</h1><p class="subtitle">Share important news with students and parents.</p></div><button class="btn btn-primary" data-add="announcement">＋ Add announcement</button></div>
+        <div class="table-panel"><div class="toolbar"><input class="search" id="announcementSearch" placeholder="Search announcements..."><span class="subtitle" id="announcementCount"></span></div><div class="table-wrap"><table><thead><tr><th>Title</th><th>Category</th><th>Date</th><th>Actions</th></tr></thead><tbody id="announcementsTable"></tbody></table></div></div>
+      </section>
+      <section class="page" id="page-events">
+        <div class="page-head"><div><p class="eyebrow">SCHOOL ACTIVITIES</p><h1>Events</h1><p class="subtitle">Keep upcoming and past school events organised.</p></div><button class="btn btn-primary" data-add="event">＋ Add event</button></div>
+        <div class="table-panel"><div class="toolbar"><input class="search" id="eventSearch" placeholder="Search events..."><span class="subtitle" id="eventCount"></span></div><div class="table-wrap"><table><thead><tr><th>Event</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead><tbody id="eventsTable"></tbody></table></div></div>
+      </section>
+      <section class="page" id="page-gallery">
+        <div class="page-head"><div><p class="eyebrow">SCHOOL MEMORIES</p><h1>Gallery</h1><p class="subtitle">Upload and manage photos displayed on the public website.</p></div><button class="btn btn-primary" id="uploadBtn">＋ Upload photos</button></div>
+        <input type="file" id="photoInput" accept="image/*" multiple hidden>
+        <div class="table-panel"><div class="toolbar"><span class="subtitle" id="galleryCount">Your uploaded photos</span><input class="search" id="gallerySearch" placeholder="Search photos..."></div><div class="gallery-grid" id="galleryGrid"></div></div>
+      </section>
+      <section class="page" id="page-settings">
+        <div class="page-head"><div><p class="eyebrow">PREFERENCES</p><h1>Settings</h1><p class="subtitle">Basic school website information.</p></div></div>
+        <div class="settings-grid">
+          <div class="panel"><div class="panel-head"><h3>School information</h3></div><div class="field"><label>School name</label><input value="GGELS Government Girls Elementary School" readonly></div><div class="field"><label>Location</label><input value="Khudadad Colony, Karachi" readonly></div><div class="setting-note">These details are shown for reference in this UI prototype. We can make them editable when the public website data structure is finalised.</div></div>
+          <div class="panel"><div class="panel-head"><h3>About this admin panel</h3></div><p class="subtitle" style="line-height:1.8">This first version stores demo content in this browser only. It is not yet connected to a database and does not include real login protection.</p><div class="setting-note">Before publishing, connect Supabase Authentication, database Row Level Security (RLS), and private upload permissions. Never place a service-role key in frontend code.</div></div>
+        </div>
+      </section>
+      <footer>GGELS · Government Girls Elementary School<br>Educate • Empower • Excel</footer>
+    </div>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle">Add item</h2><button class="close" id="closeModal" aria-label="Close">✕</button></div>
+    <form id="itemForm">
+      <input type="hidden" id="itemType"><input type="hidden" id="itemId">
+      <div class="field"><label for="itemTitle">Title</label><input id="itemTitle" required maxlength="100" placeholder="Enter a title"></div>
+      <div class="field" id="categoryField"><label for="itemCategory">Category</label><select id="itemCategory"><option>General</option><option>Important</option><option>Academic</option><option>Holiday</option><option>Sports</option><option>Celebration</option></select></div>
+      <div class="field" id="dateField"><label for="itemDate">Date</label><input id="itemDate" type="date" required></div>
+      <div class="field"><label for="itemDescription">Description</label><textarea id="itemDescription" required maxlength="1200" placeholder="Write the details here..."></textarea></div>
+      <div class="form-actions"><button type="button" class="btn btn-light" id="cancelModal">Cancel</button><button class="btn btn-primary" type="submit">Save</button></div>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

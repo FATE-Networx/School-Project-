@@ -1,0 +1,27 @@
+[
+    {
+        "eventdate":25,
+        "eventmonth":"Apr",
+        "eventname": "Annual Sports Day",
+        "eventdescription":"Games,teamwork,fun.",
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxmUo5q7Na5ZHS37q_LJ6jQElKvt4yWrdCExWtNKzTtQ&s=10"
+    },
+
+    {
+        "eventdate":19,
+        "eventmonth":"Nov",
+        "eventname": "Happy Childrens Day",
+        "eventdescription":"Special Childrens Day Festival.",
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREfHfU5LLHsDQhp8fXqS6v0it2HQmvG-C8-hkJWQ63bg&s=10"
+    },
+
+    {
+        "eventdate":30,
+        "eventmonth":"Nov",
+        "eventname": "Winter Vacations",
+        "eventdescription":"Enjoy Your Winter Vacations.",
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl4kkfAvSe6rUvVRUYkIvBB5FBfTC2-3BJxA8uGvYaQ&s"
+    }
+
+    
+]

@@ -1,0 +1,422 @@
+.location-page {
+    background: #fbf7ef;
+    color: #17251c;
+}
+
+
+
+.location-hero {
+    min-height: 280px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 45px 6%;
+    overflow: hidden;
+    background: #f7f3e9;
+}
+
+.location-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 480px;
+}
+
+.location-eyebrow {
+    color: #a98727;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.location-hero h1 {
+    font-family: Georgia, serif;
+    color: #073e2d;
+    font-size: clamp(42px, 5vw, 65px);
+    margin: 12px 0;
+}
+
+.location-hero-content p {
+    max-width: 370px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.location-hero-image {
+    position: absolute;
+    inset: 0 0 0 38%;
+    background:
+        linear-gradient(90deg, #f7f3e9 0%, transparent 45%),
+        url("../images/hero-school-img.png") center/cover no-repeat;
+}
+
+
+.location-info {
+    width: 94%;
+    max-width: 1400px;
+    margin: 30px auto 22px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.info-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 22px 17px;
+    min-height: 100px;
+    background: #f0f2e8;
+    border: 1px solid #e1e4d8;
+    border-radius: 14px;
+}
+
+.info-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #07543b;
+    color: white;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.info-card h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #173e30;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+.map-section {
+    width: 94%;
+    max-width: 1400px;
+    margin: 22px auto 35px;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(250px, 0.75fr);
+    gap: 20px;
+}
+
+.map-container {
+    min-width: 0;
+    height: 370px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 1px solid #deded2;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.directions-card {
+    position: relative;
+    min-width: 0;
+    min-height: 370px;
+    padding: 30px 25px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #06452f;
+    color: white;
+}
+
+.direction-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.directions-card h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.directions-card > p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.directions-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    margin: 25px 0;
+    padding: 14px 10px;
+    border-radius: 30px;
+    background: #f7f3e9;
+    color: #073e2d;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.directions-btn:hover {
+    background: #e6b85c;
+    transform: translateY(-2px);
+}
+
+.direction-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    color: #e6b85c;
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+.direction-divider span {
+    height: 1px;
+    flex: 1;
+    background: rgba(230, 184, 92, 0.6);
+}
+
+.directions-card .map-search-text {
+    font-size: 13px;
+}
+
+.directions-decoration {
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+    font-size: 75px;
+    color: rgba(255,255,255,0.09);
+}
+
+
+
+.reach-section {
+    width: 94%;
+    max-width: 1400px;
+    margin: 35px auto 40px;
+}
+
+.reach-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.reach-heading span {
+    height: 1px;
+    max-width: 300px;
+    flex: 1;
+    background: #c8a64d;
+}
+
+.reach-heading h2 {
+    font-family: Georgia, serif;
+    color: #073e2d;
+    font-size: 30px;
+    text-align: center;
+}
+
+.transport-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.transport-card {
+    text-align: center;
+    padding: 25px 17px;
+    background: #f2f3eb;
+    border: 1px solid #dce0d5;
+    border-radius: 14px;
+    transition: 0.25s;
+}
+
+.transport-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(7, 62, 45, 0.08);
+}
+
+.transport-card > i {
+    font-size: 35px;
+    color: #07543b;
+    margin-bottom: 13px;
+}
+
+.transport-card h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #173e30;
+    margin-bottom: 10px;
+}
+
+.transport-card p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+.location-quote {
+    width: 94%;
+    max-width: 1400px;
+    min-height: 190px;
+    margin: 35px auto 45px;
+    display: flex;
+    align-items: center;
+    padding: 35px 5%;
+    border-radius: 18px;
+    background:
+        linear-gradient(90deg, rgba(4, 55, 38, 0.96), rgba(4, 55, 38, 0.45)),
+        url("../images/school-students.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.quote-content {
+    max-width: 650px;
+}
+
+.quote-content > i {
+    color: #e6b85c;
+    font-size: 25px;
+}
+
+.quote-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(20px, 3vw, 30px);
+    font-style: italic;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+
+.quote-content p {
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 950px) {
+
+    .location-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .map-section {
+        grid-template-columns: minmax(0, 1.5fr) minmax(230px, 0.8fr);
+    }
+
+    .transport-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .location-hero {
+        min-height: 300px;
+        padding: 35px 6%;
+    }
+
+    .location-hero-image {
+        inset: 0;
+        opacity: 0.35;
+        background:
+            linear-gradient(90deg, #f7f3e9 0%, rgba(247,243,233,0.7) 100%),
+            url("../images/school-building.jpg") center/cover no-repeat;
+    }
+
+    .location-hero-content {
+        max-width: 100%;
+    }
+
+    .location-hero h1 {
+        font-size: 43px;
+    }
+
+    .location-hero-content p {
+        font-size: 18px;
+    }
+
+    .location-info {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 22px;
+    }
+
+    .info-card {
+        min-height: auto;
+        padding: 17px;
+    }
+
+    .map-section {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+
+    .directions-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .directions-btn {
+        max-width: 320px;
+    }
+
+    .reach-heading {
+        gap: 10px;
+    }
+
+    .reach-heading h2 {
+        font-size: 23px;
+    }
+
+    .transport-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .transport-card {
+        padding: 20px 12px;
+    }
+
+    .location-quote {
+        min-height: 210px;
+        padding: 25px;
+    }
+
+}
+
+
+
+@media (max-width: 380px) {
+
+    .location-hero h1 {
+        font-size: 36px;
+    }
+
+    .transport-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reach-heading h2 {
+        font-size: 20px;
+    }
+
+}
